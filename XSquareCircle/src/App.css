@@ -1,0 +1,36 @@
+:root{
+  --bg:#f6f7fb; --card:#ffffff; --text:#0f172a; --muted:#64748b;
+  --border:#e5e7eb; --brand:#2563eb; --brand-600:#1d4ed8; --danger:#ef4444; --danger-600:#dc2626;
+}
+
+*{ box-sizing:border-box }
+html,body,#root{ height:100%; margin:0 }
+body{ font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; background:var(--bg); color:var(--text) }
+
+/* Center the app */
+.page{
+  height:100vh;
+  width:100vw;
+  display:flex;
+  flex-direction:column;
+  padding:clamp(16px,3vw,40px);
+  justify-content: center;
+  align-items: center;
+}
+.square {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #a81620; /* yellow-400 */
+  height: 500px;
+  width: 500px;
+  border: 4px solid #000; /* black border for square */
+}
+
+.circle {
+  height: 400px;
+  width: 400px;
+  border-radius: 50%;
+  background-color: #eb5a25; /* blue-600 */
+  border: 4px solid #000; /* white border around circle */
+}
